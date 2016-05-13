@@ -1,8 +1,14 @@
 Welcome to the 448bFinal wiki!
 
-
-* Parse Web Pages - javascript
+Two parts:
+* Parse Web Pages
 * Create Web Pages 
-*    Style guidelines
-*    Iterative or auto?
+
+Part One:
+* Let's do it in JavaScript
+* Library preferred, otherwise do it ourselves
+
+Part two:
+*  Style guidelines
+*  Iterative or auto-layout
 
