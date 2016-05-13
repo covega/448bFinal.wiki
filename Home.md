@@ -12,3 +12,9 @@ Part two:
 *  Style guidelines
 *  Iterative or auto-layout
 
+Problems to solve: 
+* Under/over use of space 
+* Proper use of headers 
+* Proper use of color
+* Navbars
+
